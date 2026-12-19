@@ -1,21 +1,21 @@
-‎{
-‎  "log": { "loglevel": "warning" },
-‎  "inbounds": [
-‎    {
-‎      "port": 8080,
-‎      "protocol": "vless",
-‎      "settings": {
-‎        "clients": [ { "id": "40623ec7-fa3c-416d-9a62-d1545ca91cfe" } ],
-‎        "decryption": "none"
-‎      },
-‎      "streamSettings": {
-‎        "network": "ws",
-‎        "wsSettings": { "path": "/ws" }
-‎      }
-‎    }
-‎  ],
-‎  "outbounds": [
-‎    { "protocol": "freedom" }
-‎  ]
-‎}
-‎
+{
+  "log": { "loglevel": "warning" },
+  "inbounds": [
+    {
+      "port": 8080,
+      "protocol": "vless",
+      "settings": {
+        "clients": [ { "id": "40623ec7-fa3c-416d-9a62-d1545ca91cfe" } ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": { "path": "/ws" }
+      }
+    }
+  ],
+  "outbounds": [
+    { "protocol": "freedom" }
+  ]
+}
+
